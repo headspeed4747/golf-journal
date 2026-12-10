@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-10",
+  "type": "practice",
+  "title": "手は柔らかく、体幹で振る。",
+  "club": "DR・アイアン",
+  "weather": "雨・風あり",
+  "done": "ティー35mm（1球目のみ40mm）、打点と打感、ボールとの距離を検証。アイアンは起き上がり抑制と体幹回転。",
+  "good": "アイアンのシャンク大幅減少。\n体幹の回転でストレート弾道。\nドライバー最高初速70m/s。",
+  "bad": "自然に振ると右へ逃げ、左手で閉じるとフック。グリップに力が入るとダフリ。",
+  "discoveries": "胸の高さを変えないと右股関節に自然に乗る。\nグリップを真下に下ろす意識でP6改善。\nボールから離れると初速65→69→70m/s（各条件1球）。",
+  "cues": [
+    "グリップの極限脱力",
+    "胸の高さを変えない",
+    "グリップを真下に下ろす",
+    "体幹で回す"
+  ],
+  "avoid": "左手で無理に閉じる。飛ばそうとして力む。",
+  "issues": "ドライバーの自然なつかまり。アドレス距離の再現。",
+  "next": "7Iで感覚を再現。DRはFADEとNEUTRALを比較。",
+  "message": "胸の高さを変えず、腕を下ろして体幹で回す。力まないこと！",
+  "notes": "本人の体感を中心に記録。ハンドファーストは未計測。打点と打感の因果、MOIとの相性は仮説。FIRST 10は提案メニューであり本人の選択前。",
+  "metrics": "G440 K / ATTAS V2 5X / 8° FLAT / FADE / 前方鉛2.5g / 45.25インチ / ボール補正ON",
+  "first10": [
+    {
+      "name": "胸の高さ維持の素振り",
+      "minutes": 2,
+      "how": "体幹でゆっくり回る",
+      "feeling": "右股関節に自然に乗る"
+    },
+    {
+      "name": "7I ハーフスイング",
+      "minutes": 3,
+      "how": "脱力してグリップを下ろす",
+      "feeling": "軽いインパクト"
+    },
+    {
+      "name": "7I 体幹回転ドリル",
+      "minutes": 3,
+      "how": "腕の下降と回転を同調",
+      "feeling": "ストレート弾道"
+    },
+    {
+      "name": "7I 通常スイング",
+      "minutes": 2,
+      "how": "7割の力感で振る",
+      "feeling": "前回の打感を再現"
+    }
+  ],
+  "shots": [
+    {
+      "speed": 68,
+      "carry": 229,
+      "total": 237,
+      "launch": 18,
+      "curve": "L7",
+      "strike": "トゥ",
+      "feel": "",
+      "club": "DR"
+    },
+    {
+      "speed": 67,
+      "carry": 227,
+      "total": 236,
+      "launch": 19,
+      "curve": "R7",
+      "strike": "中央上",
+      "feel": "良好",
+      "club": "DR"
+    },
+    {
+      "speed": 67,
+      "carry": 211,
+      "total": 220,
+      "launch": 15,
+      "curve": "R15",
+      "strike": "ヒール",
+      "feel": "硬い",
+      "club": "DR"
+    },
+    {
+      "speed": 64,
+      "carry": 217,
+      "total": 241,
+      "launch": 16,
+      "curve": "L5",
+      "strike": "中央上",
+      "feel": "硬い",
+      "club": "DR"
+    },
+    {
+      "speed": 66,
+      "carry": 235,
+      "total": 259,
+      "launch": 16,
+      "curve": "L28",
+      "strike": "トゥ上",
+      "feel": "良好",
+      "club": "DR"
+    },
+    {
+      "speed": 67,
+      "carry": 230,
+      "total": 240,
+      "launch": 16,
+      "curve": "R16",
+      "strike": "ヒール下",
+      "feel": "良好",
+      "club": "DR"
+    },
+    {
+      "speed": 68,
+      "carry": 217,
+      "total": 225,
+      "launch": 18,
+      "curve": "R21",
+      "strike": "ヒール下",
+      "feel": "良好",
+      "club": "DR"
+    },
+    {
+      "speed": 68,
+      "carry": 225,
+      "total": 235,
+      "launch": 18,
+      "curve": "R8",
+      "strike": "中央",
+      "feel": "良好",
+      "club": "DR"
+    },
+    {
+      "speed": 65,
+      "carry": 223,
+      "total": 233,
+      "launch": 17,
+      "curve": "R8",
+      "strike": "ヒール",
+      "feel": "硬い",
+      "club": "DR"
+    },
+    {
+      "speed": 69,
+      "carry": 232,
+      "total": 241,
+      "launch": 18,
+      "curve": "R10",
+      "strike": "中央下",
+      "feel": "良好",
+      "club": "DR"
+    },
+    {
+      "speed": 70,
+      "carry": 243,
+      "total": 259,
+      "launch": 14,
+      "curve": "L24",
+      "strike": "トゥ下",
+      "feel": "",
+      "club": "DR"
+    }
+  ]
+}
